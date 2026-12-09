@@ -1,0 +1,55 @@
+:root {
+  --bg-deep: #0c1210;
+  --bg-panel: #141c18;
+  --bg-elevated: #1a2620;
+  --line: rgba(180, 220, 190, 0.12);
+  --text: #e8f2ec;
+  --muted: #8fa898;
+  --accent: #d4f06a;
+  --accent-ink: #1a2a0c;
+  --warn: #ffb454;
+  --danger: #ff7a7a;
+  --ok: #5ddea0;
+  --radius: 14px;
+  --font: 'Outfit', system-ui, sans-serif;
+  --display: 'Syne', 'Outfit', sans-serif;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--text);
+  background:
+    radial-gradient(1200px 700px at 12% -10%, rgba(212, 240, 106, 0.14), transparent 55%),
+    radial-gradient(900px 600px at 100% 0%, rgba(93, 222, 160, 0.1), transparent 50%),
+    linear-gradient(160deg, #0a100e 0%, #101816 45%, #0c1210 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
